@@ -1,0 +1,71 @@
+﻿1
+00:00:00,350 --> 00:00:04,340
+Bir organizasyon firması, düğün ve
+etkinlik işlerini Excel'de takip ediyordu.
+
+2
+00:00:04,810 --> 00:00:06,054
+Tablolar karmaşıktı.
+
+3
+00:00:06,254 --> 00:00:08,378
+Aranan bilgiyi bulmak da görmek de zordu.
+
+4
+00:00:08,848 --> 00:00:11,802
+Denediğimiz ilk panellerde de ekranlar karmaşık kalmıştı.
+
+5
+00:00:12,002 --> 00:00:14,074
+Firmaya daha sade bir panel gerekiyordu.
+
+6
+00:00:14,544 --> 00:00:17,964
+Bu yüzden paneli Laravel ile baştan yazdım, ekranları sade tuttum.
+
+7
+00:00:18,434 --> 00:00:22,320
+Bir işin tarihi, müşterisi, paketi, ekibi ve ödemesi tek sayfada giriliyor.
+
+8
+00:00:22,790 --> 00:00:26,158
+Kapora yazılınca, kalan tutar taksitlere kendiliğinden bölünüyor.
+
+9
+00:00:26,628 --> 00:00:30,773
+Dolu günler takvimde, yaklaşan işler ve
+geciken taksitler ana ekranda görünüyor.
+
+10
+00:00:31,243 --> 00:00:34,093
+Aranan işi bulmak için müşterinin adını yazmak yetiyor.
+
+11
+00:00:34,293 --> 00:00:36,708
+Tarihi, ekibi ve ödemeleri birlikte görünüyor.
+
+12
+00:00:37,178 --> 00:00:40,494
+Bir ödeme girilince taksit, borç ve kasa birlikte güncelleniyor.
+
+13
+00:00:40,964 --> 00:00:44,901
+Hangi gün dolu, kimin ne kadar borcu
+kaldı, Excel'de aramadan görülebiliyor.
+
+14
+00:00:45,101 --> 00:00:46,967
+Bu, her işin takibini kolaylaştırır.
+
+15
+00:00:47,437 --> 00:00:50,597
+Firma şimdi paneli deniyor, yeni düğün sezonuna hazırlanıyor.
+
+16
+00:00:51,067 --> 00:00:52,622
+Paneli tek başıma geliştirdim.
+
+17
+00:00:53,092 --> 00:00:56,822
+Başka sorunları nasıl çözdüğümü GitHub'daki projelerimde görebilirsiniz.
+
