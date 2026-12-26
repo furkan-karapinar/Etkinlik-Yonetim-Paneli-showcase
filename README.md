@@ -6,9 +6,9 @@
 ![Filament](https://img.shields.io/badge/Filament-5-FDAE4B)
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?logo=mysql&logoColor=white)
 
-[![Etkinlik Yönetim Paneli tanıtım filminin kapağı](assets/kapak.png)](assets/tanitim.mp4)
+https://github.com/user-attachments/assets/c75a9841-2053-490f-84b1-845e96c853f3
 
-▶ [Tanıtım filmini izle](assets/tanitim.mp4) (58 sn, sesli) · [altyazı](assets/tanitim-altyazi.srt)
+Tanıtım filmi: 58 sn, sesli · [filmi indir](assets/tanitim.mp4?raw=true) · [altyazı](assets/tanitim-altyazi.srt)
 
 **Durum:** Firma paneli deniyor ve yeni sezona hazırlanıyor. Kaynak kodu kapalı, bu sayfa projeyi anlatıyor.
 
